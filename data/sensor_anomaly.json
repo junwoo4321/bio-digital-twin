@@ -1,0 +1,2945 @@
+{
+  "meta": {
+    "dataset": "IndPenSim 100,000L Fed-Batch Bioreactor (DOI: 10.17632/pdnjz7zz5x.2)",
+    "methodology": "CellGemma-Inspired Residual Decomposition + PyTorch Multivariate Autoencoder",
+    "normal_batch_count": 30,
+    "fault_batch_id": 91,
+    "sensors_monitored": [
+      "Aeration rate(Fg:L/h)",
+      "Sugar feed rate(Fs:L/h)",
+      "Base flow rate(Fb:L/h)",
+      "Heating/cooling water flow rate(Fc:L/h)",
+      "Heating water flow rate(Fh:L/h)",
+      "Air head pressure(pressure:bar)",
+      "Dissolved oxygen concentration(DO2:mg/L)",
+      "Vessel Volume(V:L)",
+      "pH(pH:pH)",
+      "Temperature(T:K)",
+      "Generated heat(Q:kJ)"
+    ],
+    "generated_at_utc": "2026-12-07T07:49:37.936093+00:00"
+  },
+  "metrics": {
+    "ae_threshold": 2.7469,
+    "true_fault_flag_time": 20.0,
+    "ae_first_detection_time": 20.0,
+    "static_threshold_first_detection_time": 101.4,
+    "early_warning_lead_time": 81.4,
+    "final_train_mse": 0.16452,
+    "total_ae_alerts": 135
+  },
+  "timeseries": [
+    {
+      "time": 0.2,
+      "anomaly_score": 0.1906,
+      "static_max_z": 5.76,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 8.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 0.0
+      }
+    },
+    {
+      "time": 1.0,
+      "anomaly_score": 0.315,
+      "static_max_z": 2.736,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 8.0,
+        "Base flow rate(Fb:L/h)": 15.773,
+        "Heating/cooling water flow rate(Fc:L/h)": 99.561
+      }
+    },
+    {
+      "time": 1.8,
+      "anomaly_score": 0.0531,
+      "static_max_z": 2.736,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 8.0,
+        "Base flow rate(Fb:L/h)": 13.869,
+        "Heating/cooling water flow rate(Fc:L/h)": 58.277
+      }
+    },
+    {
+      "time": 2.6,
+      "anomaly_score": 0.0316,
+      "static_max_z": 2.736,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 8.0,
+        "Base flow rate(Fb:L/h)": 16.11,
+        "Heating/cooling water flow rate(Fc:L/h)": 44.701
+      }
+    },
+    {
+      "time": 3.4,
+      "anomaly_score": 0.0754,
+      "static_max_z": 2.736,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 12.572,
+        "Heating/cooling water flow rate(Fc:L/h)": 41.508
+      }
+    },
+    {
+      "time": 4.2,
+      "anomaly_score": 0.0225,
+      "static_max_z": 2.736,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 20.72,
+        "Heating/cooling water flow rate(Fc:L/h)": 21.094
+      }
+    },
+    {
+      "time": 5.0,
+      "anomaly_score": 0.0214,
+      "static_max_z": 2.736,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 11.029,
+        "Heating/cooling water flow rate(Fc:L/h)": 25.377
+      }
+    },
+    {
+      "time": 5.8,
+      "anomaly_score": 0.0037,
+      "static_max_z": 2.736,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating/cooling water flow rate(Fc:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 27.178,
+        "Heating/cooling water flow rate(Fc:L/h)": 31.928
+      }
+    },
+    {
+      "time": 6.6,
+      "anomaly_score": 0.0316,
+      "static_max_z": 2.736,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 11.941,
+        "Heating/cooling water flow rate(Fc:L/h)": 39.773
+      }
+    },
+    {
+      "time": 7.4,
+      "anomaly_score": 0.0022,
+      "static_max_z": 2.736,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 30.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 34.071,
+        "Heating/cooling water flow rate(Fc:L/h)": 56.871
+      }
+    },
+    {
+      "time": 8.2,
+      "anomaly_score": 0.0376,
+      "static_max_z": 2.396,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 19.032,
+        "Heating/cooling water flow rate(Fc:L/h)": 72.609
+      }
+    },
+    {
+      "time": 9.0,
+      "anomaly_score": 0.0101,
+      "static_max_z": 2.396,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 41.259,
+        "Heating/cooling water flow rate(Fc:L/h)": 86.67
+      }
+    },
+    {
+      "time": 9.8,
+      "anomaly_score": 0.0487,
+      "static_max_z": 2.396,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 26.956,
+        "Heating/cooling water flow rate(Fc:L/h)": 97.321
+      }
+    },
+    {
+      "time": 10.6,
+      "anomaly_score": 0.033,
+      "static_max_z": 2.396,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 46.718,
+        "Heating/cooling water flow rate(Fc:L/h)": 120.39
+      }
+    },
+    {
+      "time": 11.4,
+      "anomaly_score": 0.0111,
+      "static_max_z": 2.396,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 15.0,
+        "Base flow rate(Fb:L/h)": 53.585,
+        "Heating/cooling water flow rate(Fc:L/h)": 152.55
+      }
+    },
+    {
+      "time": 12.2,
+      "anomaly_score": 0.1694,
+      "static_max_z": 2.396,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 30.0,
+        "Base flow rate(Fb:L/h)": 59.741,
+        "Heating/cooling water flow rate(Fc:L/h)": 160.61
+      }
+    },
+    {
+      "time": 13.0,
+      "anomaly_score": 0.3299,
+      "static_max_z": 4.013,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 30.0,
+        "Base flow rate(Fb:L/h)": 43.141,
+        "Heating/cooling water flow rate(Fc:L/h)": 41.541
+      }
+    },
+    {
+      "time": 13.8,
+      "anomaly_score": 0.4904,
+      "static_max_z": 1.78,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 30.0,
+        "Base flow rate(Fb:L/h)": 16.975,
+        "Heating/cooling water flow rate(Fc:L/h)": 103.43
+      }
+    },
+    {
+      "time": 14.6,
+      "anomaly_score": 0.2567,
+      "static_max_z": 1.78,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 30.0,
+        "Base flow rate(Fb:L/h)": 49.096,
+        "Heating/cooling water flow rate(Fc:L/h)": 172.84
+      }
+    },
+    {
+      "time": 15.4,
+      "anomaly_score": 0.215,
+      "static_max_z": 1.78,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 30.0,
+        "Base flow rate(Fb:L/h)": 12.102,
+        "Heating/cooling water flow rate(Fc:L/h)": 95.564
+      }
+    },
+    {
+      "time": 16.2,
+      "anomaly_score": 0.0653,
+      "static_max_z": 1.78,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 75.0,
+        "Base flow rate(Fb:L/h)": 48.674,
+        "Heating/cooling water flow rate(Fc:L/h)": 82.503
+      }
+    },
+    {
+      "time": 17.0,
+      "anomaly_score": 0.1602,
+      "static_max_z": 1.78,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 75.0,
+        "Base flow rate(Fb:L/h)": 52.407,
+        "Heating/cooling water flow rate(Fc:L/h)": 154.9
+      }
+    },
+    {
+      "time": 17.8,
+      "anomaly_score": 0.2183,
+      "static_max_z": 1.78,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 75.0,
+        "Base flow rate(Fb:L/h)": 52.1,
+        "Heating/cooling water flow rate(Fc:L/h)": 149.61
+      }
+    },
+    {
+      "time": 18.6,
+      "anomaly_score": 0.1278,
+      "static_max_z": 1.78,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 75.0,
+        "Base flow rate(Fb:L/h)": 54.352,
+        "Heating/cooling water flow rate(Fc:L/h)": 163.97
+      }
+    },
+    {
+      "time": 19.4,
+      "anomaly_score": 0.0475,
+      "static_max_z": 1.78,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 42.0,
+        "Sugar feed rate(Fs:L/h)": 75.0,
+        "Base flow rate(Fb:L/h)": 64.542,
+        "Heating/cooling water flow rate(Fc:L/h)": 180.66
+      }
+    },
+    {
+      "time": 20.2,
+      "anomaly_score": 2073564979134464.0,
+      "static_max_z": 6.338,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 41.383,
+        "Heating/cooling water flow rate(Fc:L/h)": 56.55
+      }
+    },
+    {
+      "time": 21.0,
+      "anomaly_score": 2073564979134464.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 13.502,
+        "Heating/cooling water flow rate(Fc:L/h)": 123.64
+      }
+    },
+    {
+      "time": 21.8,
+      "anomaly_score": 2073564979134464.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 48.249,
+        "Heating/cooling water flow rate(Fc:L/h)": 106.02
+      }
+    },
+    {
+      "time": 22.6,
+      "anomaly_score": 2073564979134464.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 10.948,
+        "Heating/cooling water flow rate(Fc:L/h)": 114.7
+      }
+    },
+    {
+      "time": 23.4,
+      "anomaly_score": 2073564979134464.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 52.643,
+        "Heating/cooling water flow rate(Fc:L/h)": 56.155
+      }
+    },
+    {
+      "time": 24.2,
+      "anomaly_score": 74218184114176.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 15.336,
+        "Heating/cooling water flow rate(Fc:L/h)": 47.919
+      }
+    },
+    {
+      "time": 25.0,
+      "anomaly_score": 74218175725568.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 44.255,
+        "Heating/cooling water flow rate(Fc:L/h)": 44.716
+      }
+    },
+    {
+      "time": 25.8,
+      "anomaly_score": 74218175725568.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 39.169,
+        "Heating/cooling water flow rate(Fc:L/h)": 45.969
+      }
+    },
+    {
+      "time": 26.6,
+      "anomaly_score": 74218175725568.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 30.081,
+        "Heating/cooling water flow rate(Fc:L/h)": 45.931
+      }
+    },
+    {
+      "time": 27.4,
+      "anomaly_score": 74218175725568.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 50.077,
+        "Heating/cooling water flow rate(Fc:L/h)": 44.683
+      }
+    },
+    {
+      "time": 28.2,
+      "anomaly_score": 115965912154112.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 27.879,
+        "Heating/cooling water flow rate(Fc:L/h)": 51.905
+      }
+    },
+    {
+      "time": 29.0,
+      "anomaly_score": 115965912154112.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 36.72,
+        "Heating/cooling water flow rate(Fc:L/h)": 54.848
+      }
+    },
+    {
+      "time": 29.8,
+      "anomaly_score": 115965912154112.0,
+      "static_max_z": 2.744,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 2.0,
+        "Base flow rate(Fb:L/h)": 31.002,
+        "Heating/cooling water flow rate(Fc:L/h)": 51.253
+      }
+    },
+    {
+      "time": 30.6,
+      "anomaly_score": 0.1812,
+      "static_max_z": 1.481,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 37.0,
+        "Base flow rate(Fb:L/h)": 43.529,
+        "Heating/cooling water flow rate(Fc:L/h)": 98.803
+      }
+    },
+    {
+      "time": 31.4,
+      "anomaly_score": 0.2468,
+      "static_max_z": 1.475,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 37.0,
+        "Base flow rate(Fb:L/h)": 53.328,
+        "Heating/cooling water flow rate(Fc:L/h)": 127.4
+      }
+    },
+    {
+      "time": 32.2,
+      "anomaly_score": 0.0831,
+      "static_max_z": 1.471,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 43.0,
+        "Base flow rate(Fb:L/h)": 39.92,
+        "Heating/cooling water flow rate(Fc:L/h)": 126.63
+      }
+    },
+    {
+      "time": 33.0,
+      "anomaly_score": 0.1161,
+      "static_max_z": 1.464,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 43.0,
+        "Base flow rate(Fb:L/h)": 65.799,
+        "Heating/cooling water flow rate(Fc:L/h)": 131.76
+      }
+    },
+    {
+      "time": 33.8,
+      "anomaly_score": 0.0654,
+      "static_max_z": 1.458,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 43.0,
+        "Base flow rate(Fb:L/h)": 52.639,
+        "Heating/cooling water flow rate(Fc:L/h)": 116.53
+      }
+    },
+    {
+      "time": 34.6,
+      "anomaly_score": 0.0273,
+      "static_max_z": 1.453,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 43.0,
+        "Base flow rate(Fb:L/h)": 42.089,
+        "Heating/cooling water flow rate(Fc:L/h)": 115.79
+      }
+    },
+    {
+      "time": 35.4,
+      "anomaly_score": 0.0871,
+      "static_max_z": 1.446,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 43.0,
+        "Base flow rate(Fb:L/h)": 64.405,
+        "Heating/cooling water flow rate(Fc:L/h)": 130.78
+      }
+    },
+    {
+      "time": 36.2,
+      "anomaly_score": 0.081,
+      "static_max_z": 1.44,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 47.0,
+        "Base flow rate(Fb:L/h)": 51.015,
+        "Heating/cooling water flow rate(Fc:L/h)": 139.42
+      }
+    },
+    {
+      "time": 37.0,
+      "anomaly_score": 0.1009,
+      "static_max_z": 1.434,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 47.0,
+        "Base flow rate(Fb:L/h)": 55.47,
+        "Heating/cooling water flow rate(Fc:L/h)": 169.88
+      }
+    },
+    {
+      "time": 37.8,
+      "anomaly_score": 0.2755,
+      "static_max_z": 1.426,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 47.0,
+        "Base flow rate(Fb:L/h)": 73.414,
+        "Heating/cooling water flow rate(Fc:L/h)": 205.28
+      }
+    },
+    {
+      "time": 38.6,
+      "anomaly_score": 0.2255,
+      "static_max_z": 1.477,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 47.0,
+        "Base flow rate(Fb:L/h)": 62.23,
+        "Heating/cooling water flow rate(Fc:L/h)": 224.39
+      }
+    },
+    {
+      "time": 39.4,
+      "anomaly_score": 0.1114,
+      "static_max_z": 1.491,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 55.0,
+        "Sugar feed rate(Fs:L/h)": 47.0,
+        "Base flow rate(Fb:L/h)": 45.253,
+        "Heating/cooling water flow rate(Fc:L/h)": 225.81
+      }
+    },
+    {
+      "time": 40.2,
+      "anomaly_score": 0.1107,
+      "static_max_z": 1.405,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 51.0,
+        "Base flow rate(Fb:L/h)": 55.877,
+        "Heating/cooling water flow rate(Fc:L/h)": 192.08
+      }
+    },
+    {
+      "time": 41.0,
+      "anomaly_score": 0.0932,
+      "static_max_z": 1.398,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 51.0,
+        "Base flow rate(Fb:L/h)": 56.123,
+        "Heating/cooling water flow rate(Fc:L/h)": 186.69
+      }
+    },
+    {
+      "time": 41.8,
+      "anomaly_score": 0.0869,
+      "static_max_z": 1.39,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 51.0,
+        "Base flow rate(Fb:L/h)": 56.314,
+        "Heating/cooling water flow rate(Fc:L/h)": 178.6
+      }
+    },
+    {
+      "time": 42.6,
+      "anomaly_score": 0.0775,
+      "static_max_z": 1.382,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 51.0,
+        "Base flow rate(Fb:L/h)": 55.543,
+        "Heating/cooling water flow rate(Fc:L/h)": 171.37
+      }
+    },
+    {
+      "time": 43.4,
+      "anomaly_score": 0.1346,
+      "static_max_z": 1.374,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 51.0,
+        "Base flow rate(Fb:L/h)": 60.06,
+        "Heating/cooling water flow rate(Fc:L/h)": 181.09
+      }
+    },
+    {
+      "time": 44.2,
+      "anomaly_score": 0.133,
+      "static_max_z": 1.365,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 57.0,
+        "Base flow rate(Fb:L/h)": 60.226,
+        "Heating/cooling water flow rate(Fc:L/h)": 195.85
+      }
+    },
+    {
+      "time": 45.0,
+      "anomaly_score": 0.1862,
+      "static_max_z": 1.356,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 57.0,
+        "Base flow rate(Fb:L/h)": 71.379,
+        "Heating/cooling water flow rate(Fc:L/h)": 201.73
+      }
+    },
+    {
+      "time": 45.8,
+      "anomaly_score": 0.1042,
+      "static_max_z": 1.347,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 57.0,
+        "Base flow rate(Fb:L/h)": 49.031,
+        "Heating/cooling water flow rate(Fc:L/h)": 190.15
+      }
+    },
+    {
+      "time": 46.6,
+      "anomaly_score": 0.0787,
+      "static_max_z": 1.34,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 57.0,
+        "Base flow rate(Fb:L/h)": 54.988,
+        "Heating/cooling water flow rate(Fc:L/h)": 193.24
+      }
+    },
+    {
+      "time": 47.4,
+      "anomaly_score": 0.181,
+      "static_max_z": 1.33,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 57.0,
+        "Base flow rate(Fb:L/h)": 73.426,
+        "Heating/cooling water flow rate(Fc:L/h)": 204.45
+      }
+    },
+    {
+      "time": 48.2,
+      "anomaly_score": 0.2048,
+      "static_max_z": 1.321,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 61.0,
+        "Base flow rate(Fb:L/h)": 61.213,
+        "Heating/cooling water flow rate(Fc:L/h)": 208.45
+      }
+    },
+    {
+      "time": 49.0,
+      "anomaly_score": 0.2326,
+      "static_max_z": 1.535,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 61.0,
+        "Base flow rate(Fb:L/h)": 74.148,
+        "Heating/cooling water flow rate(Fc:L/h)": 230.22
+      }
+    },
+    {
+      "time": 49.8,
+      "anomaly_score": 0.2271,
+      "static_max_z": 1.772,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 61.0,
+        "Base flow rate(Fb:L/h)": 74.123,
+        "Heating/cooling water flow rate(Fc:L/h)": 253.93
+      }
+    },
+    {
+      "time": 50.6,
+      "anomaly_score": 0.2894,
+      "static_max_z": 4.71,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 61.0,
+        "Base flow rate(Fb:L/h)": 69.09,
+        "Heating/cooling water flow rate(Fc:L/h)": 406.77
+      }
+    },
+    {
+      "time": 51.4,
+      "anomaly_score": 0.1267,
+      "static_max_z": 1.381,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 61.0,
+        "Base flow rate(Fb:L/h)": 74.533,
+        "Heating/cooling water flow rate(Fc:L/h)": 214.84
+      }
+    },
+    {
+      "time": 52.2,
+      "anomaly_score": 0.2667,
+      "static_max_z": 1.659,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 65.0,
+        "Base flow rate(Fb:L/h)": 71.557,
+        "Heating/cooling water flow rate(Fc:L/h)": 239.01
+      }
+    },
+    {
+      "time": 53.0,
+      "anomaly_score": 0.1042,
+      "static_max_z": 1.096,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 65.0,
+        "Base flow rate(Fb:L/h)": 73.436,
+        "Heating/cooling water flow rate(Fc:L/h)": 127.69
+      }
+    },
+    {
+      "time": 53.8,
+      "anomaly_score": 0.3425,
+      "static_max_z": 1.041,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 65.0,
+        "Base flow rate(Fb:L/h)": 85.176,
+        "Heating/cooling water flow rate(Fc:L/h)": 154.33
+      }
+    },
+    {
+      "time": 54.6,
+      "anomaly_score": 0.1493,
+      "static_max_z": 0.985,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 65.0,
+        "Base flow rate(Fb:L/h)": 92.523,
+        "Heating/cooling water flow rate(Fc:L/h)": 96.856
+      }
+    },
+    {
+      "time": 55.4,
+      "anomaly_score": 0.3915,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 65.0,
+        "Base flow rate(Fb:L/h)": 82.42,
+        "Heating/cooling water flow rate(Fc:L/h)": 125.24
+      }
+    },
+    {
+      "time": 56.2,
+      "anomaly_score": 0.0914,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 72.0,
+        "Base flow rate(Fb:L/h)": 80.036,
+        "Heating/cooling water flow rate(Fc:L/h)": 71.08
+      }
+    },
+    {
+      "time": 57.0,
+      "anomaly_score": 0.0755,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 72.0,
+        "Base flow rate(Fb:L/h)": 83.534,
+        "Heating/cooling water flow rate(Fc:L/h)": 52.996
+      }
+    },
+    {
+      "time": 57.8,
+      "anomaly_score": 0.0747,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 72.0,
+        "Base flow rate(Fb:L/h)": 84.35,
+        "Heating/cooling water flow rate(Fc:L/h)": 51.286
+      }
+    },
+    {
+      "time": 58.6,
+      "anomaly_score": 0.0984,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 72.0,
+        "Base flow rate(Fb:L/h)": 85.586,
+        "Heating/cooling water flow rate(Fc:L/h)": 50.426
+      }
+    },
+    {
+      "time": 59.4,
+      "anomaly_score": 0.118,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 72.0,
+        "Base flow rate(Fb:L/h)": 90.531,
+        "Heating/cooling water flow rate(Fc:L/h)": 43.651
+      }
+    },
+    {
+      "time": 60.2,
+      "anomaly_score": 0.1104,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 76.0,
+        "Base flow rate(Fb:L/h)": 90.457,
+        "Heating/cooling water flow rate(Fc:L/h)": 37.608
+      }
+    },
+    {
+      "time": 61.0,
+      "anomaly_score": 0.1219,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 76.0,
+        "Base flow rate(Fb:L/h)": 90.842,
+        "Heating/cooling water flow rate(Fc:L/h)": 44.523
+      }
+    },
+    {
+      "time": 61.8,
+      "anomaly_score": 0.1252,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 76.0,
+        "Base flow rate(Fb:L/h)": 94.072,
+        "Heating/cooling water flow rate(Fc:L/h)": 43.188
+      }
+    },
+    {
+      "time": 62.6,
+      "anomaly_score": 0.1437,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 76.0,
+        "Base flow rate(Fb:L/h)": 97.709,
+        "Heating/cooling water flow rate(Fc:L/h)": 41.331
+      }
+    },
+    {
+      "time": 63.4,
+      "anomaly_score": 0.1032,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 76.0,
+        "Base flow rate(Fb:L/h)": 90.544,
+        "Heating/cooling water flow rate(Fc:L/h)": 35.637
+      }
+    },
+    {
+      "time": 64.2,
+      "anomaly_score": 0.104,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 91.002,
+        "Heating/cooling water flow rate(Fc:L/h)": 32.488
+      }
+    },
+    {
+      "time": 65.0,
+      "anomaly_score": 0.0906,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 92.487,
+        "Heating/cooling water flow rate(Fc:L/h)": 26.417
+      }
+    },
+    {
+      "time": 65.8,
+      "anomaly_score": 0.0401,
+      "static_max_z": 0.957,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 78.384,
+        "Heating/cooling water flow rate(Fc:L/h)": 19.17
+      }
+    },
+    {
+      "time": 66.6,
+      "anomaly_score": 0.0558,
+      "static_max_z": 1.072,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 86.478,
+        "Heating/cooling water flow rate(Fc:L/h)": 14.822
+      }
+    },
+    {
+      "time": 67.4,
+      "anomaly_score": 0.0832,
+      "static_max_z": 1.098,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 91.593,
+        "Heating/cooling water flow rate(Fc:L/h)": 9.827
+      }
+    },
+    {
+      "time": 68.2,
+      "anomaly_score": 0.0397,
+      "static_max_z": 1.182,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 84.0,
+        "Base flow rate(Fb:L/h)": 74.752,
+        "Heating/cooling water flow rate(Fc:L/h)": 5.963
+      }
+    },
+    {
+      "time": 69.0,
+      "anomaly_score": 0.0643,
+      "static_max_z": 1.234,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 84.0,
+        "Base flow rate(Fb:L/h)": 79.502,
+        "Heating/cooling water flow rate(Fc:L/h)": 8.349
+      }
+    },
+    {
+      "time": 69.8,
+      "anomaly_score": 0.089,
+      "static_max_z": 1.297,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 84.0,
+        "Base flow rate(Fb:L/h)": 89.6,
+        "Heating/cooling water flow rate(Fc:L/h)": 6.951
+      }
+    },
+    {
+      "time": 70.6,
+      "anomaly_score": 0.0584,
+      "static_max_z": 1.367,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 84.0,
+        "Base flow rate(Fb:L/h)": 72.217,
+        "Heating/cooling water flow rate(Fc:L/h)": 3.593
+      }
+    },
+    {
+      "time": 71.4,
+      "anomaly_score": 0.0666,
+      "static_max_z": 1.418,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Temperature(T:K)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 84.0,
+        "Base flow rate(Fb:L/h)": 72.256,
+        "Heating/cooling water flow rate(Fc:L/h)": 4.833
+      }
+    },
+    {
+      "time": 72.2,
+      "anomaly_score": 0.1463,
+      "static_max_z": 1.39,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 96.43,
+        "Heating/cooling water flow rate(Fc:L/h)": 6.293
+      }
+    },
+    {
+      "time": 73.0,
+      "anomaly_score": 0.1887,
+      "static_max_z": 1.447,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 104.88,
+        "Heating/cooling water flow rate(Fc:L/h)": 12.541
+      }
+    },
+    {
+      "time": 73.8,
+      "anomaly_score": 0.1319,
+      "static_max_z": 1.501,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 92.157,
+        "Heating/cooling water flow rate(Fc:L/h)": 14.101
+      }
+    },
+    {
+      "time": 74.6,
+      "anomaly_score": 0.0869,
+      "static_max_z": 1.65,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 86.493,
+        "Heating/cooling water flow rate(Fc:L/h)": 11.2
+      }
+    },
+    {
+      "time": 75.4,
+      "anomaly_score": 0.1301,
+      "static_max_z": 1.128,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 96.275,
+        "Heating/cooling water flow rate(Fc:L/h)": 34.697
+      }
+    },
+    {
+      "time": 76.2,
+      "anomaly_score": 872442343981056.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 82.687,
+        "Heating/cooling water flow rate(Fc:L/h)": 41.606
+      }
+    },
+    {
+      "time": 77.0,
+      "anomaly_score": 872442343981056.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 9.616,
+        "Heating/cooling water flow rate(Fc:L/h)": 4.967
+      }
+    },
+    {
+      "time": 77.8,
+      "anomaly_score": 872442343981056.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 75.625,
+        "Heating/cooling water flow rate(Fc:L/h)": 24.031
+      }
+    },
+    {
+      "time": 78.6,
+      "anomaly_score": 872442343981056.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 51.256,
+        "Heating/cooling water flow rate(Fc:L/h)": 0.197
+      }
+    },
+    {
+      "time": 79.4,
+      "anomaly_score": 872442343981056.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 16.426,
+        "Heating/cooling water flow rate(Fc:L/h)": 26.074
+      }
+    },
+    {
+      "time": 80.2,
+      "anomaly_score": 463863581507584.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 81.091,
+        "Heating/cooling water flow rate(Fc:L/h)": 0.267
+      }
+    },
+    {
+      "time": 81.0,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 16.075,
+        "Heating/cooling water flow rate(Fc:L/h)": 8.711
+      }
+    },
+    {
+      "time": 81.8,
+      "anomaly_score": 463863581507584.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 31.663,
+        "Heating/cooling water flow rate(Fc:L/h)": 35.88
+      }
+    },
+    {
+      "time": 82.6,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 70.185,
+        "Heating/cooling water flow rate(Fc:L/h)": 11.015
+      }
+    },
+    {
+      "time": 83.4,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 6.096,
+        "Heating/cooling water flow rate(Fc:L/h)": 36.483
+      }
+    },
+    {
+      "time": 84.2,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 48.251,
+        "Heating/cooling water flow rate(Fc:L/h)": 3.96
+      }
+    },
+    {
+      "time": 85.0,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 44.887,
+        "Heating/cooling water flow rate(Fc:L/h)": 6.445
+      }
+    },
+    {
+      "time": 85.8,
+      "anomaly_score": 463863581507584.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 11.188,
+        "Heating/cooling water flow rate(Fc:L/h)": 29.489
+      }
+    },
+    {
+      "time": 86.6,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 67.401,
+        "Heating/cooling water flow rate(Fc:L/h)": 9.758
+      }
+    },
+    {
+      "time": 87.4,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 28.172,
+        "Heating/cooling water flow rate(Fc:L/h)": 34.902
+      }
+    },
+    {
+      "time": 88.2,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 24.46,
+        "Heating/cooling water flow rate(Fc:L/h)": 4.837
+      }
+    },
+    {
+      "time": 89.0,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.161,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 72.076,
+        "Heating/cooling water flow rate(Fc:L/h)": 11.538
+      }
+    },
+    {
+      "time": 89.8,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 60.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 31.36,
+        "Heating/cooling water flow rate(Fc:L/h)": 5.429
+      }
+    },
+    {
+      "time": 90.6,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 38.921,
+        "Heating/cooling water flow rate(Fc:L/h)": 6.704
+      }
+    },
+    {
+      "time": 91.4,
+      "anomaly_score": 463863648616448.0,
+      "static_max_z": 2.073,
+      "is_ae_alert": true,
+      "top_driver_sensor": "Sugar feed rate(Fs:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 20.0,
+        "Base flow rate(Fb:L/h)": 96.871,
+        "Heating/cooling water flow rate(Fc:L/h)": 51.353
+      }
+    },
+    {
+      "time": 92.2,
+      "anomaly_score": 0.4564,
+      "static_max_z": 2.415,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 60.311,
+        "Heating/cooling water flow rate(Fc:L/h)": 78.597
+      }
+    },
+    {
+      "time": 93.0,
+      "anomaly_score": 0.1267,
+      "static_max_z": 2.371,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Heating water flow rate(Fh:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 10.594
+      }
+    },
+    {
+      "time": 93.8,
+      "anomaly_score": 0.2314,
+      "static_max_z": 2.291,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 3.056,
+        "Heating/cooling water flow rate(Fc:L/h)": 75.879
+      }
+    },
+    {
+      "time": 94.6,
+      "anomaly_score": 0.364,
+      "static_max_z": 2.327,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 36.659,
+        "Heating/cooling water flow rate(Fc:L/h)": 0.914
+      }
+    },
+    {
+      "time": 95.4,
+      "anomaly_score": 0.2579,
+      "static_max_z": 2.286,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 29.003,
+        "Heating/cooling water flow rate(Fc:L/h)": 32.363
+      }
+    },
+    {
+      "time": 96.2,
+      "anomaly_score": 0.257,
+      "static_max_z": 2.252,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 4.957,
+        "Heating/cooling water flow rate(Fc:L/h)": 32.354
+      }
+    },
+    {
+      "time": 97.0,
+      "anomaly_score": 0.3892,
+      "static_max_z": 2.291,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 27.309,
+        "Heating/cooling water flow rate(Fc:L/h)": 9.152
+      }
+    },
+    {
+      "time": 97.8,
+      "anomaly_score": 0.3374,
+      "static_max_z": 2.407,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 38.256,
+        "Heating/cooling water flow rate(Fc:L/h)": 9.338
+      }
+    },
+    {
+      "time": 98.6,
+      "anomaly_score": 0.1852,
+      "static_max_z": 2.268,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 11.542,
+        "Heating/cooling water flow rate(Fc:L/h)": 73.778
+      }
+    },
+    {
+      "time": 99.4,
+      "anomaly_score": 0.362,
+      "static_max_z": 2.239,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 12.629,
+        "Heating/cooling water flow rate(Fc:L/h)": 0.852
+      }
+    },
+    {
+      "time": 100.2,
+      "anomaly_score": 0.2647,
+      "static_max_z": 2.275,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 25.469,
+        "Heating/cooling water flow rate(Fc:L/h)": 9.437
+      }
+    },
+    {
+      "time": 101.0,
+      "anomaly_score": 1.55,
+      "static_max_z": 3.377,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 1.165,
+        "Heating/cooling water flow rate(Fc:L/h)": 2.772
+      }
+    },
+    {
+      "time": 101.8,
+      "anomaly_score": 2.814,
+      "static_max_z": 5.017,
+      "is_ae_alert": true,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.073,
+        "Heating/cooling water flow rate(Fc:L/h)": 70.105
+      }
+    },
+    {
+      "time": 102.6,
+      "anomaly_score": 0.5998,
+      "static_max_z": 3.109,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.005,
+        "Heating/cooling water flow rate(Fc:L/h)": 10.616
+      }
+    },
+    {
+      "time": 103.4,
+      "anomaly_score": 0.2732,
+      "static_max_z": 1.598,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 46.338
+      }
+    },
+    {
+      "time": 104.2,
+      "anomaly_score": 0.5371,
+      "static_max_z": 1.842,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 3.679,
+        "Heating/cooling water flow rate(Fc:L/h)": 17.694
+      }
+    },
+    {
+      "time": 105.0,
+      "anomaly_score": 0.386,
+      "static_max_z": 1.603,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 25.176,
+        "Heating/cooling water flow rate(Fc:L/h)": 34.454
+      }
+    },
+    {
+      "time": 105.8,
+      "anomaly_score": 0.3175,
+      "static_max_z": 1.569,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 6.673,
+        "Heating/cooling water flow rate(Fc:L/h)": 12.279
+      }
+    },
+    {
+      "time": 106.6,
+      "anomaly_score": 0.3818,
+      "static_max_z": 1.562,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 13.773,
+        "Heating/cooling water flow rate(Fc:L/h)": 51.924
+      }
+    },
+    {
+      "time": 107.4,
+      "anomaly_score": 0.2819,
+      "static_max_z": 1.563,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 18.369,
+        "Heating/cooling water flow rate(Fc:L/h)": 98.159
+      }
+    },
+    {
+      "time": 108.2,
+      "anomaly_score": 0.3661,
+      "static_max_z": 1.543,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 4.771,
+        "Heating/cooling water flow rate(Fc:L/h)": 29.395
+      }
+    },
+    {
+      "time": 109.0,
+      "anomaly_score": 0.3584,
+      "static_max_z": 1.565,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 19.115,
+        "Heating/cooling water flow rate(Fc:L/h)": 32.661
+      }
+    },
+    {
+      "time": 109.8,
+      "anomaly_score": 0.3242,
+      "static_max_z": 1.553,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 11.526,
+        "Heating/cooling water flow rate(Fc:L/h)": 11.987
+      }
+    },
+    {
+      "time": 110.6,
+      "anomaly_score": 0.3787,
+      "static_max_z": 1.539,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 10.618,
+        "Heating/cooling water flow rate(Fc:L/h)": 43.682
+      }
+    },
+    {
+      "time": 111.4,
+      "anomaly_score": 0.3211,
+      "static_max_z": 1.542,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 20.93,
+        "Heating/cooling water flow rate(Fc:L/h)": 77.904
+      }
+    },
+    {
+      "time": 112.2,
+      "anomaly_score": 0.3503,
+      "static_max_z": 1.501,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 7.12,
+        "Heating/cooling water flow rate(Fc:L/h)": 24.642
+      }
+    },
+    {
+      "time": 113.0,
+      "anomaly_score": 0.3808,
+      "static_max_z": 1.518,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 13.283,
+        "Heating/cooling water flow rate(Fc:L/h)": 27.937
+      }
+    },
+    {
+      "time": 113.8,
+      "anomaly_score": 0.327,
+      "static_max_z": 1.514,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 11.936,
+        "Heating/cooling water flow rate(Fc:L/h)": 10.861
+      }
+    },
+    {
+      "time": 114.6,
+      "anomaly_score": 0.3602,
+      "static_max_z": 1.506,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 7.438,
+        "Heating/cooling water flow rate(Fc:L/h)": 42.581
+      }
+    },
+    {
+      "time": 115.4,
+      "anomaly_score": 0.3953,
+      "static_max_z": 1.51,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 15.126,
+        "Heating/cooling water flow rate(Fc:L/h)": 5.438
+      }
+    },
+    {
+      "time": 116.2,
+      "anomaly_score": 0.4971,
+      "static_max_z": 1.989,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 4.59,
+        "Heating/cooling water flow rate(Fc:L/h)": 8.022
+      }
+    },
+    {
+      "time": 117.0,
+      "anomaly_score": 0.3889,
+      "static_max_z": 1.495,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 15.5,
+        "Heating/cooling water flow rate(Fc:L/h)": 37.593
+      }
+    },
+    {
+      "time": 117.8,
+      "anomaly_score": 0.4292,
+      "static_max_z": 1.483,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 8.354,
+        "Heating/cooling water flow rate(Fc:L/h)": 13.143
+      }
+    },
+    {
+      "time": 118.6,
+      "anomaly_score": 0.4154,
+      "static_max_z": 1.483,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 14.779,
+        "Heating/cooling water flow rate(Fc:L/h)": 47.342
+      }
+    },
+    {
+      "time": 119.4,
+      "anomaly_score": 0.4132,
+      "static_max_z": 1.481,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 13.09,
+        "Heating/cooling water flow rate(Fc:L/h)": 0.554
+      }
+    },
+    {
+      "time": 120.2,
+      "anomaly_score": 0.5891,
+      "static_max_z": 2.08,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 8.783,
+        "Heating/cooling water flow rate(Fc:L/h)": 9.385
+      }
+    },
+    {
+      "time": 121.0,
+      "anomaly_score": 0.4521,
+      "static_max_z": 1.449,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 16.977,
+        "Heating/cooling water flow rate(Fc:L/h)": 39.018
+      }
+    },
+    {
+      "time": 121.8,
+      "anomaly_score": 0.3915,
+      "static_max_z": 1.416,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 10.715,
+        "Heating/cooling water flow rate(Fc:L/h)": 12.759
+      }
+    },
+    {
+      "time": 122.6,
+      "anomaly_score": 0.4264,
+      "static_max_z": 1.423,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 14.54,
+        "Heating/cooling water flow rate(Fc:L/h)": 39.513
+      }
+    },
+    {
+      "time": 123.4,
+      "anomaly_score": 0.4111,
+      "static_max_z": 1.422,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 14.129,
+        "Heating/cooling water flow rate(Fc:L/h)": 64.017
+      }
+    },
+    {
+      "time": 124.2,
+      "anomaly_score": 0.5369,
+      "static_max_z": 2.163,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 9.926,
+        "Heating/cooling water flow rate(Fc:L/h)": 10.558
+      }
+    },
+    {
+      "time": 125.0,
+      "anomaly_score": 0.4699,
+      "static_max_z": 1.429,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 12.589,
+        "Heating/cooling water flow rate(Fc:L/h)": 33.239
+      }
+    },
+    {
+      "time": 125.8,
+      "anomaly_score": 0.4435,
+      "static_max_z": 1.427,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 10.935,
+        "Heating/cooling water flow rate(Fc:L/h)": 11.352
+      }
+    },
+    {
+      "time": 126.6,
+      "anomaly_score": 0.4109,
+      "static_max_z": 1.414,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 8.912,
+        "Heating/cooling water flow rate(Fc:L/h)": 41.909
+      }
+    },
+    {
+      "time": 127.4,
+      "anomaly_score": 0.4233,
+      "static_max_z": 1.416,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 10.396,
+        "Heating/cooling water flow rate(Fc:L/h)": 72.617
+      }
+    },
+    {
+      "time": 128.2,
+      "anomaly_score": 0.5882,
+      "static_max_z": 2.413,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 8.582,
+        "Heating/cooling water flow rate(Fc:L/h)": 12.071
+      }
+    },
+    {
+      "time": 129.0,
+      "anomaly_score": 0.4948,
+      "static_max_z": 1.411,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 10.706,
+        "Heating/cooling water flow rate(Fc:L/h)": 37.677
+      }
+    },
+    {
+      "time": 129.8,
+      "anomaly_score": 0.478,
+      "static_max_z": 1.406,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 8.585,
+        "Heating/cooling water flow rate(Fc:L/h)": 11.099
+      }
+    },
+    {
+      "time": 130.6,
+      "anomaly_score": 0.7004,
+      "static_max_z": 1.649,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 36.898
+      }
+    },
+    {
+      "time": 131.4,
+      "anomaly_score": 1.9052,
+      "static_max_z": 3.328,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 82.267
+      }
+    },
+    {
+      "time": 132.2,
+      "anomaly_score": 0.7206,
+      "static_max_z": 3.627,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 14.408
+      }
+    },
+    {
+      "time": 133.0,
+      "anomaly_score": 0.387,
+      "static_max_z": 1.598,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 62.023
+      }
+    },
+    {
+      "time": 133.8,
+      "anomaly_score": 0.8269,
+      "static_max_z": 2.15,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 1.408,
+        "Heating/cooling water flow rate(Fc:L/h)": 23.351
+      }
+    },
+    {
+      "time": 134.6,
+      "anomaly_score": 0.6299,
+      "static_max_z": 1.359,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 18.59,
+        "Heating/cooling water flow rate(Fc:L/h)": 41.65
+      }
+    },
+    {
+      "time": 135.4,
+      "anomaly_score": 0.5192,
+      "static_max_z": 1.607,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.473,
+        "Heating/cooling water flow rate(Fc:L/h)": 13.94
+      }
+    },
+    {
+      "time": 136.2,
+      "anomaly_score": 0.5812,
+      "static_max_z": 1.336,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 18.069,
+        "Heating/cooling water flow rate(Fc:L/h)": 61.311
+      }
+    },
+    {
+      "time": 137.0,
+      "anomaly_score": 0.4202,
+      "static_max_z": 1.533,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 2.624,
+        "Heating/cooling water flow rate(Fc:L/h)": 130.55
+      }
+    },
+    {
+      "time": 137.8,
+      "anomaly_score": 0.8611,
+      "static_max_z": 3.942,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 14.977,
+        "Heating/cooling water flow rate(Fc:L/h)": 22.055
+      }
+    },
+    {
+      "time": 138.6,
+      "anomaly_score": 0.4601,
+      "static_max_z": 1.435,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 6.603,
+        "Heating/cooling water flow rate(Fc:L/h)": 71.407
+      }
+    },
+    {
+      "time": 139.4,
+      "anomaly_score": 0.6429,
+      "static_max_z": 1.983,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 10.338,
+        "Heating/cooling water flow rate(Fc:L/h)": 22.068
+      }
+    },
+    {
+      "time": 140.2,
+      "anomaly_score": 0.5419,
+      "static_max_z": 1.326,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 10.971,
+        "Heating/cooling water flow rate(Fc:L/h)": 67.154
+      }
+    },
+    {
+      "time": 141.0,
+      "anomaly_score": 0.5009,
+      "static_max_z": 1.434,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 6.629,
+        "Heating/cooling water flow rate(Fc:L/h)": 130.08
+      }
+    },
+    {
+      "time": 141.8,
+      "anomaly_score": 0.7641,
+      "static_max_z": 4.011,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 14.318,
+        "Heating/cooling water flow rate(Fc:L/h)": 20.451
+      }
+    },
+    {
+      "time": 142.6,
+      "anomaly_score": 0.5048,
+      "static_max_z": 1.463,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 5.458,
+        "Heating/cooling water flow rate(Fc:L/h)": 75.232
+      }
+    },
+    {
+      "time": 143.4,
+      "anomaly_score": 0.6233,
+      "static_max_z": 2.295,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 17.913,
+        "Heating/cooling water flow rate(Fc:L/h)": 25.812
+      }
+    },
+    {
+      "time": 144.2,
+      "anomaly_score": 0.4209,
+      "static_max_z": 1.428,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 6.86,
+        "Heating/cooling water flow rate(Fc:L/h)": 3.485
+      }
+    },
+    {
+      "time": 145.0,
+      "anomaly_score": 0.4538,
+      "static_max_z": 1.275,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 13.033,
+        "Heating/cooling water flow rate(Fc:L/h)": 88.345
+      }
+    },
+    {
+      "time": 145.8,
+      "anomaly_score": 0.5019,
+      "static_max_z": 2.841,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 14.866,
+        "Heating/cooling water flow rate(Fc:L/h)": 14.07
+      }
+    },
+    {
+      "time": 146.6,
+      "anomaly_score": 0.4104,
+      "static_max_z": 1.414,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 7.42,
+        "Heating/cooling water flow rate(Fc:L/h)": 47.039
+      }
+    },
+    {
+      "time": 147.4,
+      "anomaly_score": 0.4951,
+      "static_max_z": 1.559,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 16.908,
+        "Heating/cooling water flow rate(Fc:L/h)": 13.808
+      }
+    },
+    {
+      "time": 148.2,
+      "anomaly_score": 0.5352,
+      "static_max_z": 1.393,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 8.415,
+        "Heating/cooling water flow rate(Fc:L/h)": 47.829
+      }
+    },
+    {
+      "time": 149.0,
+      "anomaly_score": 0.4443,
+      "static_max_z": 1.287,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 12.567,
+        "Heating/cooling water flow rate(Fc:L/h)": 110.66
+      }
+    },
+    {
+      "time": 149.8,
+      "anomaly_score": 0.7328,
+      "static_max_z": 3.797,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 12.03,
+        "Heating/cooling water flow rate(Fc:L/h)": 18.669
+      }
+    },
+    {
+      "time": 150.6,
+      "anomaly_score": 0.7647,
+      "static_max_z": 1.798,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 71.687
+      }
+    },
+    {
+      "time": 151.4,
+      "anomaly_score": 1.2254,
+      "static_max_z": 3.603,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 26.385
+      }
+    },
+    {
+      "time": 152.2,
+      "anomaly_score": 1.972,
+      "static_max_z": 4.072,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 56.793
+      }
+    },
+    {
+      "time": 153.0,
+      "anomaly_score": 0.1856,
+      "static_max_z": 2.1,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 22.763
+      }
+    },
+    {
+      "time": 153.8,
+      "anomaly_score": 0.5513,
+      "static_max_z": 1.598,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 44.132
+      }
+    },
+    {
+      "time": 154.6,
+      "anomaly_score": 0.6416,
+      "static_max_z": 1.868,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 17.929,
+        "Heating/cooling water flow rate(Fc:L/h)": 17.688
+      }
+    },
+    {
+      "time": 155.4,
+      "anomaly_score": 0.4038,
+      "static_max_z": 1.51,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 3.555,
+        "Heating/cooling water flow rate(Fc:L/h)": 86.227
+      }
+    },
+    {
+      "time": 156.2,
+      "anomaly_score": 0.6853,
+      "static_max_z": 1.509,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 13.133,
+        "Heating/cooling water flow rate(Fc:L/h)": 13.19
+      }
+    },
+    {
+      "time": 157.0,
+      "anomaly_score": 0.572,
+      "static_max_z": 1.301,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 11.975,
+        "Heating/cooling water flow rate(Fc:L/h)": 55.608
+      }
+    },
+    {
+      "time": 157.8,
+      "anomaly_score": 0.5167,
+      "static_max_z": 1.432,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 6.718,
+        "Heating/cooling water flow rate(Fc:L/h)": 138.47
+      }
+    },
+    {
+      "time": 158.6,
+      "anomaly_score": 1.0057,
+      "static_max_z": 4.705,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 22.104,
+        "Heating/cooling water flow rate(Fc:L/h)": 24.664
+      }
+    },
+    {
+      "time": 159.4,
+      "anomaly_score": 0.5495,
+      "static_max_z": 1.359,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Dissolved oxygen concentration(DO2:mg/L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 90.0,
+        "Base flow rate(Fb:L/h)": 9.667,
+        "Heating/cooling water flow rate(Fc:L/h)": 106.92
+      }
+    },
+    {
+      "time": 160.2,
+      "anomaly_score": 0.3816,
+      "static_max_z": 1.464,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 12.764,
+        "Heating/cooling water flow rate(Fc:L/h)": 67.091
+      }
+    },
+    {
+      "time": 161.0,
+      "anomaly_score": 0.4233,
+      "static_max_z": 1.127,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 25.544,
+        "Heating/cooling water flow rate(Fc:L/h)": 160.14
+      }
+    },
+    {
+      "time": 161.8,
+      "anomaly_score": 0.6243,
+      "static_max_z": 5.48,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 12.008,
+        "Heating/cooling water flow rate(Fc:L/h)": 30.524
+      }
+    },
+    {
+      "time": 162.6,
+      "anomaly_score": 0.3856,
+      "static_max_z": 1.143,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 20.161,
+        "Heating/cooling water flow rate(Fc:L/h)": 130.52
+      }
+    },
+    {
+      "time": 163.4,
+      "anomaly_score": 0.66,
+      "static_max_z": 4.049,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 26.274,
+        "Heating/cooling water flow rate(Fc:L/h)": 20.382
+      }
+    },
+    {
+      "time": 164.2,
+      "anomaly_score": 0.349,
+      "static_max_z": 1.239,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 14.499,
+        "Heating/cooling water flow rate(Fc:L/h)": 85.446
+      }
+    },
+    {
+      "time": 165.0,
+      "anomaly_score": 0.6332,
+      "static_max_z": 2.584,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 23.968,
+        "Heating/cooling water flow rate(Fc:L/h)": 29.933
+      }
+    },
+    {
+      "time": 165.8,
+      "anomaly_score": 0.6427,
+      "static_max_z": 1.254,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 36.376,
+        "Heating/cooling water flow rate(Fc:L/h)": 54.302
+      }
+    },
+    {
+      "time": 166.6,
+      "anomaly_score": 0.7511,
+      "static_max_z": 1.926,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 41.587,
+        "Heating/cooling water flow rate(Fc:L/h)": 17.631
+      }
+    },
+    {
+      "time": 167.4,
+      "anomaly_score": 0.7516,
+      "static_max_z": 1.322,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 38.57,
+        "Heating/cooling water flow rate(Fc:L/h)": 71.779
+      }
+    },
+    {
+      "time": 168.2,
+      "anomaly_score": 0.6457,
+      "static_max_z": 1.297,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 40.116,
+        "Heating/cooling water flow rate(Fc:L/h)": 158.08
+      }
+    },
+    {
+      "time": 169.0,
+      "anomaly_score": 0.7241,
+      "static_max_z": 4.932,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Vessel Volume(V:L)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 29.584,
+        "Heating/cooling water flow rate(Fc:L/h)": 27.836
+      }
+    },
+    {
+      "time": 169.8,
+      "anomaly_score": 0.4921,
+      "static_max_z": 1.294,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 24.832,
+        "Heating/cooling water flow rate(Fc:L/h)": 99.46
+      }
+    },
+    {
+      "time": 170.6,
+      "anomaly_score": 0.6461,
+      "static_max_z": 3.54,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 15.781
+      }
+    },
+    {
+      "time": 171.4,
+      "anomaly_score": 1.7017,
+      "static_max_z": 3.589,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 68.682
+      }
+    },
+    {
+      "time": 172.2,
+      "anomaly_score": 0.9029,
+      "static_max_z": 4.14,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 24.889
+      }
+    },
+    {
+      "time": 173.0,
+      "anomaly_score": 0.479,
+      "static_max_z": 1.738,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 123.01
+      }
+    },
+    {
+      "time": 173.8,
+      "anomaly_score": 0.8249,
+      "static_max_z": 4.252,
+      "is_ae_alert": false,
+      "top_driver_sensor": "pH(pH:pH)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 0.0,
+        "Heating/cooling water flow rate(Fc:L/h)": 20.48
+      }
+    },
+    {
+      "time": 174.6,
+      "anomaly_score": 0.6675,
+      "static_max_z": 1.106,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 19.874,
+        "Heating/cooling water flow rate(Fc:L/h)": 106.2
+      }
+    },
+    {
+      "time": 175.4,
+      "anomaly_score": 0.7299,
+      "static_max_z": 4.141,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 31.567,
+        "Heating/cooling water flow rate(Fc:L/h)": 19.664
+      }
+    },
+    {
+      "time": 176.2,
+      "anomaly_score": 0.3726,
+      "static_max_z": 1.521,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 3.132,
+        "Heating/cooling water flow rate(Fc:L/h)": 89.977
+      }
+    },
+    {
+      "time": 177.0,
+      "anomaly_score": 0.9007,
+      "static_max_z": 2.867,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 21.193,
+        "Heating/cooling water flow rate(Fc:L/h)": 33.01
+      }
+    },
+    {
+      "time": 177.8,
+      "anomaly_score": 0.9731,
+      "static_max_z": 1.109,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 38.825,
+        "Heating/cooling water flow rate(Fc:L/h)": 67.717
+      }
+    },
+    {
+      "time": 178.6,
+      "anomaly_score": 0.4438,
+      "static_max_z": 2.491,
+      "is_ae_alert": false,
+      "top_driver_sensor": "Base flow rate(Fb:L/h)",
+      "sensors": {
+        "Aeration rate(Fg:L/h)": 75.0,
+        "Sugar feed rate(Fs:L/h)": 80.0,
+        "Base flow rate(Fb:L/h)": 7.324,
+        "Heating/cooling water flow rate(Fc:L/h)": 26.257
+      }
+    }
+  ]
+}

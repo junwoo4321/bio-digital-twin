@@ -1,0 +1,240 @@
+{
+  "updated_at_utc": "2026-12-05T09:00:33.871450+00:00",
+  "stats": {
+    "total_recalls": 12,
+    "class_1_count": 0,
+    "class_2_count": 12,
+    "total_papers": 10
+  },
+  "ai_briefing": null,
+  "openfda_recalls": [
+    {
+      "recall_number": "D-0187-2027",
+      "report_date": "20261125",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.",
+      "reason_for_recall": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "tags": [
+        "안정성 일탈"
+      ]
+    },
+    {
+      "recall_number": "D-0186-2027",
+      "report_date": "20261125",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle,  Rx only, SUN PHARMA, NDC 47335-410-22.",
+      "reason_for_recall": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "tags": [
+        "안정성 일탈"
+      ]
+    },
+    {
+      "recall_number": "D-0159-2027",
+      "report_date": "20261111",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "BioMed Laboratories, LLC.",
+      "product_description": "Tychasis Coats Aloe Lotion (Allantoin 0.5%) packaged in a)0.5 oz, b)8 oz (NDC 70211-704-08), and c)33 oz (NDC 70211-704-33) bottles, Manufactured for: Tychasis Corporation, Dallas, TX 75227. There is no NDC for the 0.5 o",
+      "reason_for_recall": "Failed Stability Specifications: OOS stability results included viscosity and appearance results that did not align with the established specifications.",
+      "tags": [
+        "안정성 일탈"
+      ]
+    },
+    {
+      "recall_number": "D-0160-2027",
+      "report_date": "20261111",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "BioMed Laboratories, LLC.",
+      "product_description": "Tychasis Coats Aloe Creme (Allantoin 0.5%), packaged in a) 4oz (NDC 70211-703-04), and b)16 oz (NDC 70211-703-16) jars, Manufactured for: Tychasis Corporation, Dallas, TX 75227.",
+      "reason_for_recall": "Failed Stability Specifications: OOS stability results included viscosity and appearance results that did not align with the established specifications.",
+      "tags": [
+        "안정성 일탈"
+      ]
+    },
+    {
+      "recall_number": "D-0161-2027",
+      "report_date": "20261111",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "BioMed Laboratories, LLC.",
+      "product_description": "Tychasis Coats Aloe Liniment (Methyl salicylate 10%), packaged a) 0.5 oz, b) 8 oz (NDC 70211-704-08) c) 33oz (NDC 70211-704-33) bottles, Manufactured for: Tychasis Corporation, Dallas, TX 75227.  There is no NDC for the ",
+      "reason_for_recall": "Failed Stability Specifications: OOS stability results included viscosity and appearance results that did not align with the established specifications.",
+      "tags": [
+        "안정성 일탈"
+      ]
+    },
+    {
+      "recall_number": "D-0107-2027",
+      "report_date": "20261104",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "Direct Rx",
+      "product_description": "Lidocaine Ointment USP, 5.0 % 50g JAR, Rx only, Packaged and Distributed by: Direct Rx Dawsonville, GA 30534, NDC 72189-0211-50",
+      "reason_for_recall": "Subpotent Drug",
+      "tags": [
+        "역가 저하"
+      ]
+    },
+    {
+      "recall_number": "D-0110-2027",
+      "report_date": "20261104",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "Brandywine Pharmaceuticals, LLC",
+      "product_description": "Theophylline Extended-Release Tablets, 100 mg, Rx Only, 100-count bottle, Distributed by: Brandywine Pharmaceuticals, LLC, West Chester, PA 19382, NDC: 71321-500-10",
+      "reason_for_recall": "CGMP Deviations: interruption in the ongoing stability testing program conducted at a third-party laboratory",
+      "tags": [
+        "안정성 일탈"
+      ]
+    },
+    {
+      "recall_number": "D-0111-2027",
+      "report_date": "20261104",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "Brandywine Pharmaceuticals, LLC",
+      "product_description": "Theophylline Extended-Release Tablets, 200 mg, Rx Only, 100-count bottle, Distributed by: Brandywine Pharmaceuticals, LLC, West Chester, PA 19382, NDC: 71321-501-10.",
+      "reason_for_recall": "CGMP Deviations: interruption in the ongoing stability testing program conducted at a third-party laboratory",
+      "tags": [
+        "안정성 일탈"
+      ]
+    },
+    {
+      "recall_number": "D-0052-2027",
+      "report_date": "20261028",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "Pfizer",
+      "product_description": "Levoxyl (levothyroxine sodium tablets, USP), tablets, 175 mcg, 100 tablet bottle, Rx only, Distributed by Pfizer Inc., New York, NY 10017, Made in Austria.  NDC 60793-859-01.",
+      "reason_for_recall": "Subpotent Drug: confirmed out-of-specification (OOS) assay during stability testing.",
+      "tags": [
+        "안정성 일탈",
+        "역가 저하"
+      ]
+    },
+    {
+      "recall_number": "D-0051-2027",
+      "report_date": "20261028",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "Pfizer",
+      "product_description": "Levoxyl (levothyroxine sodium tablets, USP), tablets, 175 mcg, 1000-count bottle, Rx only,  Distributed by Pfizer Inc., New York, NY 10017, Made in Austria.  NDC 60793-859-10",
+      "reason_for_recall": "Subpotent Drug: confirmed out-of-specification (OOS) assay during stability testing.",
+      "tags": [
+        "안정성 일탈",
+        "역가 저하"
+      ]
+    },
+    {
+      "recall_number": "D-0013-2027",
+      "report_date": "20261014",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "Preferred Pharmaceuticals, Inc.",
+      "product_description": "Lidocaine Ointment USP, 5% (Generic for Xylocaine), packaged in a 50 g jar, Rx only, Mfg: Taro Pharmaceuticals U.S.A., Inc., Prod# (NDC): 68788-7865-05",
+      "reason_for_recall": "Subpotent Drug",
+      "tags": [
+        "역가 저하"
+      ]
+    },
+    {
+      "recall_number": "D-0012-2027",
+      "report_date": "20261014",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "recalling_firm": "BioSpectra, Inc.",
+      "product_description": "Biospectra Tris/Tromethamine, USP, GMP, API Grade, Manufactured at 100 Majestic Way, Bangor, PA 18013, NDC 64173-101-25",
+      "reason_for_recall": "Failed stability specifications",
+      "tags": [
+        "안정성 일탈"
+      ]
+    }
+  ],
+  "pubmed_papers": [
+    {
+      "pmid": "43125390",
+      "title": "Detergent-Dependent Changes in Protein Melting Behavior Affect Drug-Target Identification in Thermal Stability Proteomics.",
+      "journal": "Journal of proteome research",
+      "pubdate": "2026 Nov 26",
+      "authors": "Sniezek C, Glukhova VA, Schmitz C",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125390/"
+    },
+    {
+      "pmid": "43124573",
+      "title": "Electrothermal Mapping: A Methodology for Decoupling Redox, Protonation, and Denaturation Dynamics of Cytochrome c.",
+      "journal": "Journal of the American Chemical Society",
+      "pubdate": "2026 Nov 20",
+      "authors": "Gamero-Quijano A, Tormo-Román CC, Galmés-Ordinas MÁ",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124573/"
+    },
+    {
+      "pmid": "43103091",
+      "title": "GraphTM: Protein thermal stability prediction via a graph attention network enhanced by multidimensional physicochemical edge features.",
+      "journal": "Journal of molecular graphics & modelling",
+      "pubdate": "2026 Nov 23",
+      "authors": "Xu Y, Hu W, Yao Z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103091/"
+    },
+    {
+      "pmid": "43073497",
+      "title": "Performance of Food-Grade Tetragenococcus halophilus Strain KBC with Probiotic Potential in Fermenting Sago Hampas Hydrolysate as an Alternative Carbon Source.",
+      "journal": "Current microbiology",
+      "pubdate": "2026 Nov 24",
+      "authors": "Sani HM, Ibrahim MF, Abd-Aziz S",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073497/"
+    },
+    {
+      "pmid": "43065079",
+      "title": "Proteome stability and dynamic protein complex profiling identified EEF1A1 as a novel translation regulator of autophagy and mitophagy.",
+      "journal": "Cell communication and signaling : CCS",
+      "pubdate": "2026 Aug 19",
+      "authors": "Zhang S, Zeng Y, Li F",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43065079/"
+    },
+    {
+      "pmid": "43016577",
+      "title": "Quantification of lactobionate using ion-exclusion high-performance liquid chromatography.",
+      "journal": "JDS communications",
+      "pubdate": "2026 Nov",
+      "authors": "Lin Y, Amin U, Yeung CK",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43016577/"
+    },
+    {
+      "pmid": "42991945",
+      "title": "Multiscale and physically consistent multitask learning for protein melting temperature prediction.",
+      "journal": "3 Biotech",
+      "pubdate": "2026 Dec",
+      "authors": "Min R, Lin C, Teng X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42991945/"
+    },
+    {
+      "pmid": "42987998",
+      "title": "Ligand binding characterization of MCT11(SLC16A11) transporter reveals high-affinity interactions with long-chain fatty acids.",
+      "journal": "Archives of biochemistry and biophysics",
+      "pubdate": "2027 Jan",
+      "authors": "Moreno-Licona NJ, Roa-Velazquez D, Trujillo-González F",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987998/"
+    },
+    {
+      "pmid": "42948909",
+      "title": "Dissecting the molecular basis of reduced stability in staphylokinase variant 42D.",
+      "journal": "Protein science : a publication of the Protein Society",
+      "pubdate": "2026 Nov",
+      "authors": "Nemergut M, Menkyna M, Štulajterová M",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42948909/"
+    },
+    {
+      "pmid": "42918117",
+      "title": "Systematic Characterization of Thermal Stability Assay Parameters and Application in Discovery of Peptide-Protein Interactions.",
+      "journal": "Journal of proteome research",
+      "pubdate": "2026 Oct 2",
+      "authors": "Richards DM, Zhai FC, Li S",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42918117/"
+    }
+  ]
+}
